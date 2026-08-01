@@ -1,0 +1,80 @@
+#board{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    
+    margin: 20px 0px;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+header{
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 65px;
+    background-blend-mode:soft-light red;
+    padding-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    background-color: white;
+    background-image: linear-gradient(purple,white);
+    background-clip: text;
+    color: transparent;
+}
+
+body{
+    padding: none;
+    margin-left: 0;
+    width: 99vw;
+    margin-right: 0;
+    margin-top: 0;
+    min-height: 99vh;
+    background-image: linear-gradient(black,  purple 20%, grey 150%);
+}
+
+
+.cell{
+    
+    font-size: 4rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 110px;
+    display: flex;
+
+}
+
+
+.cell:hover{
+    background-color: white;
+    box-shadow: -5px 7px 5px  dimgray;
+}
+
+#button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+#reset-btn{
+    height: 50px;
+    width: 150px;
+    font-size: 17px;
+}
+
+#reset-btn:hover{
+    box-shadow: -3px 5px 5px black;
+    background-color: lightgray;
+}
+
+#status-msg{
+    color: white;
+    font-size: 2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+    text-align: center;
+}
+
